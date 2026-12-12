@@ -1,0 +1,7 @@
+QUBOX 3.2 - aplikace na plochu
+
+1) Rozbal ZIP.
+2) github.com/ondrej-pivokonsky/qubox > Add file > Upload files > pretahni VSECH 7 SOUBORU (ne slozku) > Commit changes.
+3) github.com/ondrej-pivokonsky/qubox/settings/pages > Branch: main, / (root) > Save.
+4) Za 2-3 minuty v mobilu v Chrome: ondrej-pivokonsky.github.io/qubox/
+5) Tri tecky > Pridat na plochu / Instalovat aplikaci.
